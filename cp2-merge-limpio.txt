@@ -1,0 +1,16 @@
+abraham@abraham-VirtualBox:~/Documentos/dev/actividad-6-3-git-merge-y-resoluci-n-de-conflictos-4BXA$ git merge capitulo-1 
+Actualizando 2ccf4af..db24d33
+Fast-forward
+ historia.txt | 1 +
+ 1 file changed, 1 insertion(+)
+
+abraham@abraham-VirtualBox:~/Documentos/dev/actividad-6-3-git-merge-y-resoluci-n-de-conflictos-4BXA$ git log --oneline
+db24d33 (HEAD -> main, capitulo-1) Añade línea para el capítulo 1
+2ccf4af Crea historia inicial en main
+49ee9d2 (origin/main, origin/HEAD) add deadline
+04dd0a5 Initial commit
+
+
+Una frase explicando qué es un merge sin conflicto.
+
+Ocurre cuando dos ramas se fusionan automáticamente porque los cambios realizados en ellas no se superponen en las mismas líneas de código o archivos.

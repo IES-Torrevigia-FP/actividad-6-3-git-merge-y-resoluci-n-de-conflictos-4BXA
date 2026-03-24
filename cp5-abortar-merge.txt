@@ -1,0 +1,6 @@
+abraham@abraham-VirtualBox:~/Documentos/dev/actividad-6-3-git-merge-y-resoluci-n-de-conflictos-4BXA$ git merge --abort
+fatal: No hay una fusión para abortar (falta MERGE_HEAD)
+
+Una frase que explique en qué situaciones te puede salvar este comando.
+
+Te puede salvar en caso de que hayan conflictos o simplemente si te arrepientes de haber hecho la fusión.

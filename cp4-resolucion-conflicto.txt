@@ -1,0 +1,13 @@
+abraham@abraham-VirtualBox:~/Documentos/dev/actividad-6-3-git-merge-y-resoluci-n-de-conflictos-4BXA$ git log --oneline
+3fdfdba (HEAD -> main) Resuelve conflicto en línea 2 combinando ambas versiones
+d795ff1 Modifica línea 2 en main
+67b3a7a (version-alternativa) Modifica línea 2 en rama alternativa
+db24d33 (capitulo-1) Añade línea para el capítulo 1
+2ccf4af Crea historia inicial en main
+49ee9d2 (origin/main, origin/HEAD) add deadline
+04dd0a5 Initial commit
+
+
+Una explicación (3–4 líneas) de qué pasos has seguido para resolver el conflicto.
+
+Para arreglar el conflicto he quitado los símbolos <<<<<<< HEAD, =======, >>>>>>> version-alternativa. Y he dejado el texto definitivo que quería conservar.

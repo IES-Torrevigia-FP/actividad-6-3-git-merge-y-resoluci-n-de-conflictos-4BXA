@@ -1,0 +1,7 @@
+abraham@abraham-VirtualBox:~/Documentos/dev/actividad-6-3-git-merge-y-resoluci-n-de-conflictos-4BXA$ git branch
+* main
+abraham@abraham-VirtualBox:~/Documentos/dev/actividad-6-3-git-merge-y-resoluci-n-de-conflictos-4BXA$ git log --oneline
+2ccf4af (HEAD -> main) Crea historia inicial en main
+49ee9d2 (origin/main, origin/HEAD) add deadline
+04dd0a5 Initial commit
+
